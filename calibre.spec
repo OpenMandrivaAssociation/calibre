@@ -2,7 +2,7 @@
 %define _disable_lto 1
 
 Name:		calibre
-Version:	9.19.0
+Version:	9.20.0
 %define MathJax_version 3.2.2
 Release:	1
 Summary:	E-book converter and library management
