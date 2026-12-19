@@ -55,7 +55,7 @@ BuildRequires:	python%{pyver}dist(python-dateutil)
 BuildRequires:	python%{pyver}dist(tzlocal)
 BuildRequires:	python%{pyver}dist(pillow)
 BuildRequires:	python%{pyver}dist(css-parser)
-BuildRequires:	python%{pyver}dist(kgcss) >= 1.5.0
+BuildRequires:	python%{pyver}dist(kgcss) >= 1.5
 BuildRequires:	python%{pyver}dist(feedparser)
 BuildRequires:	python%{pyver}dist(netifaces)
 BuildRequires:	python%{pyver}dist(beautifulsoup4)
@@ -94,7 +94,7 @@ Requires:	fonts-ttf-liberation
 Requires:	imagemagick
 Requires:	mathjax
 Requires:	python%{pyver}dist(css-parser)
-Requires:	python%{pyver}dist(kgcss) >= 1.5.0
+Requires:	python%{pyver}dist(kgcss) >= 1.5
 Requires:	python%{pyver}dist(odfpy)
 Requires:	python%{pyver}dist(pillow)
 Requires:	python-dbus
