@@ -2,9 +2,9 @@
 %define _disable_lto 1
 
 Name:		calibre
-Version:	9.20.0
+Version:	9.21.0
 %define MathJax_version 3.2.2
-Release:	2
+Release:	1
 Summary:	E-book converter and library management
 Group:		Office
 License:	GPLv3
@@ -55,7 +55,7 @@ BuildRequires:	python%{pyver}dist(python-dateutil)
 BuildRequires:	python%{pyver}dist(tzlocal)
 BuildRequires:	python%{pyver}dist(pillow)
 BuildRequires:	python%{pyver}dist(css-parser)
-BuildRequires:	python%{pyver}dist(kgcss) >= 1.4.1
+BuildRequires:	python%{pyver}dist(kgcss) >= 1.5.0
 BuildRequires:	python%{pyver}dist(feedparser)
 BuildRequires:	python%{pyver}dist(netifaces)
 BuildRequires:	python%{pyver}dist(beautifulsoup4)
@@ -75,7 +75,6 @@ BuildRequires:	bash-completion
 #BuildRequires:	python%%{pyver}dist(zeroconf)
 BuildRequires:	python%{pyver}dist(markdown) 
 BuildRequires:	xdg-utils
-BuildRequires:	chmlib-devel
 BuildRequires:	pkgconfig(sqlite3)
 BuildRequires:	pkgconfig(icu-i18n)
 BuildRequires:	unzip
@@ -95,7 +94,7 @@ Requires:	fonts-ttf-liberation
 Requires:	imagemagick
 Requires:	mathjax
 Requires:	python%{pyver}dist(css-parser)
-Requires:	python%{pyver}dist(kgcss) >= 1.4.1
+Requires:	python%{pyver}dist(kgcss) >= 1.5.0
 Requires:	python%{pyver}dist(odfpy)
 Requires:	python%{pyver}dist(pillow)
 Requires:	python-dbus
